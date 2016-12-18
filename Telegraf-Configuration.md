@@ -1,3 +1,4 @@
+```json
 [global_tags]
 [agent]
   interval = "10s"
@@ -68,3 +69,4 @@
     name = "memory_pool"
     mbean  = "java.lang:type=MemoryPool,name=Code Cache"
     attribute = "Usage"
+```
