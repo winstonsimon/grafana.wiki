@@ -1,3 +1,4 @@
+```json
 {
   "id": 2,
   "title": "Telegraf metrics",
@@ -3571,3 +3572,4 @@
   "links": [],
   "gnetId": 61
 }
+```
