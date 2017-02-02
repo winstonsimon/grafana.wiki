@@ -833,8 +833,8 @@
       },
       {
         "current": {
-          "text": "ats01.member.gq1.yahoo.com",
-          "value": "ats01.member.gq1.yahoo.com",
+          "text": "host",
+          "value": "host",
           "selected": false
         },
         "datasource": "telegraf",
@@ -845,8 +845,8 @@
         "name": "server",
         "options": [
           {
-            "text": "ats01.member.gq1.yahoo.com",
-            "value": "ats01.member.gq1.yahoo.com",
+            "text": "host",
+            "value": "host",
             "selected": true
           }
         ],
