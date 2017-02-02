@@ -3466,9 +3466,9 @@
       },
       {
         "current": {
-          "text": "ats01.member.gq1.yahoo.com",
+          "text": "host",
           "value": [
-            "ats01.member.gq1.yahoo.com"
+            "host"
           ],
           "tags": []
         },
@@ -3480,8 +3480,8 @@
         "name": "server",
         "options": [
           {
-            "text": "ats01.member.gq1.yahoo.com",
-            "value": "ats01.member.gq1.yahoo.com",
+            "text": "host",
+            "value": "host",
             "selected": true
           }
         ],
